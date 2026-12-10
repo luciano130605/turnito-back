@@ -1,0 +1,37 @@
+{
+  "name": "turnito-back",
+  "version": "1.0.0",
+  "description": "API de Turnito: turnos para profesionales, p\u00e1gina p\u00fablica de reservas y recordatorios por WhatsApp (Baileys). MongoDB.",
+  "scripts": {
+    "dev": "WA=fake tsx watch src/index.ts",
+    "dev:wa": "tsx watch src/index.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@fastify/cors": "^11.4.3",
+    "@fastify/jwt": "^10.2.9",
+    "@fastify/rate-limit": "^11.3.0",
+    "baileys": "^7.2.0",
+    "fastify": "^5.12.8",
+    "mongodb": "^7.10.0",
+    "pino": "^10.4.0",
+    "qrcode": "^1.5.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/qrcode": "^1.5.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}
