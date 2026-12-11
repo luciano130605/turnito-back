@@ -53,4 +53,4 @@ npm run build && npm start
 | `GET /p/:slug` · `/p/:slug/days` · `/p/:slug/slots` · `POST /p/:slug/bookings` | Página pública y reservas |
 | `GET /bookings?t=` · `POST /bookings/confirm?t=` · `POST /bookings/cancel?t=` | "Mi turno" del cliente |
 
-Horarios en hora argentina (UTC-3). Deploy: Docker (`Dockerfile`), pensado para Suga (256 MiB).
+Horarios en hora argentina (UTC-3). Deploy: Render (plan gratis) con `render.yaml` y Docker. Ojo: el plan gratis se duerme tras 15 min sin uso; mientras duerme, WhatsApp se desconecta y los recordatorios esperan a que despierte.

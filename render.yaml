@@ -1,0 +1,22 @@
+# Render: Blueprint del back de Turnito (plan gratis).
+# Render genera JWT_SECRET; MONGODB_URI se pega a mano (MongoDB Atlas, base "turnito").
+services:
+  - type: web
+    name: turnito-back
+    runtime: docker
+    plan: free
+    region: oregon
+    branch: main
+    healthCheckPath: /health
+    autoDeploy: true
+    domains:
+      - api.turnos.lucianodelapena.com
+    envVars:
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: APP_URL
+        value: https://turnos.lucianodelapena.com
+      - key: CORS_ORIGINS
+        value: https://turnos.lucianodelapena.com

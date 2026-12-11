@@ -10,7 +10,7 @@ RUN npm run build && npm prune --omit=dev
 # --- runtime ---
 FROM node:22-alpine
 WORKDIR /app
-ENV NODE_ENV=production PORT=8080 NODE_OPTIONS=--max-old-space-size=180
+ENV NODE_ENV=production PORT=8080 NODE_OPTIONS=--max-old-space-size=400
 COPY --from=build /app/node_modules ./node_modules
 COPY --from=build /app/dist ./dist
 COPY package.json ./
